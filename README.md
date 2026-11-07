@@ -37,16 +37,24 @@ Also mirrored on [Kaggle](https://www.kaggle.com/datasets/uciml/sms-spam-collect
 
 ```
 .
-├── proposal/
-│   ├── Haidar_DL_Project_Proposal.docx  # the 2-page written proposal 
-│   └── Haidar_DL_Project_Proposal.pdf   # same content
-├── data/
-│   └── spam.csv                          
-├── figures/
-│   ├── sample_messages.png              # Figure 1: representative samples
-│   └── length_distribution.png          # Figure 2: length distribution by class
-├── dataset_stats.json                   # summary stats (counts, lengths, duplicates)
-├── requirements.txt
+├── milestone1/
+│   ├── data/spam.csv
+│   ├── figures/                     # sample messages, length distribution
+│   ├── notebooks/data_exploration.ipynb
+│   ├── proposal/                    # proposal (.docx and .pdf)
+│   └── dataset_stats.json
+├── milestone2/
+│   ├── data/spam.csv
+│   ├── figures/
+│   └── notebooks/milestone2.ipynb
+├── milestone3/
+│   ├── data/spam.csv
+│   ├── checkpoints/
+│   │   ├── cnn_best.pt              # best CNN (selected by early stopping)
+│   │   └── cnn_training_log.csv     # loss / accuracy / F1 per epoch
+│   └── notebooks/
+│       ├── milestone3.ipynb         # Part 1: CNN from scratch
+│       └── milestone3_part2.ipynb   # Part 2: transfer learning
 └── README.md
 ```
 
